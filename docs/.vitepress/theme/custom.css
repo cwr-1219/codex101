@@ -112,10 +112,24 @@ html {
   background-clip: padding-box;
 }
 
-/* ==================== 全站路由/页面丝滑切换过渡 ==================== */
-.c101-route-changing #VPContent {
-  opacity: 0.72;
-  transition: opacity 0.14s ease;
+/* ==================== 全站路由/页面丝滑切换过渡 + 顶部流光加载条 ==================== */
+.c101-route-loading::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  z-index: 9999;
+  background: linear-gradient(90deg, transparent 0%, #f2834b 45%, #f5d896 75%, transparent 100%);
+  background-size: 200% 100%;
+  animation: c101-route-bar 0.9s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes c101-route-bar {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
 }
 
 .c101-route-enter #VPContent .VPDoc .content-container,

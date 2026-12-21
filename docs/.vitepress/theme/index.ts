@@ -20,31 +20,45 @@ export default {
   enhanceApp({ app, router }) {
     app.component('HomeLanding', HomeLanding)
 
-    // 丝滑页面切换过渡动画（路由切换轻盈淡入微浮，支持 prefers-reduced-motion）
+    // 丝滑页面切换过渡 + 慢网/丢包超时兜底自救（避免地址栏变了但正文卡在上一页）
     if (typeof window !== 'undefined') {
       const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
       let enterTimer: ReturnType<typeof setTimeout> | undefined
+      let stallTimer: ReturnType<typeof setTimeout> | undefined
+
+      const clearLoading = () => {
+        document.documentElement.classList.remove('c101-route-loading')
+        if (stallTimer) {
+          clearTimeout(stallTimer)
+          stallTimer = undefined
+        }
+      }
 
       const prevBefore = router.onBeforeRouteChange
       router.onBeforeRouteChange = async (to) => {
-        if (!reducedMotion()) {
-          document.documentElement.classList.add('c101-route-changing')
-        }
+        document.documentElement.classList.add('c101-route-loading')
+        if (stallTimer) clearTimeout(stallTimer)
+        // 若跨境网络丢包导致动态 chunk 加载超过 4.5s 未完成，自动回退原生导航，彻底避免死锁
+        stallTimer = setTimeout(() => {
+          if (document.documentElement.classList.contains('c101-route-loading')) {
+            clearLoading()
+            window.location.assign(to)
+          }
+        }, 4500)
         return prevBefore ? prevBefore(to) : undefined
       }
 
       const prevAfter = router.onAfterRouteChanged
       router.onAfterRouteChanged = (to) => {
+        clearLoading()
         if (!reducedMotion()) {
-          document.documentElement.classList.remove('c101-route-changing')
           document.documentElement.classList.remove('c101-route-enter')
-          // 强制回流以重播内容入场微动画
           void document.documentElement.offsetWidth
           document.documentElement.classList.add('c101-route-enter')
           if (enterTimer) clearTimeout(enterTimer)
           enterTimer = setTimeout(() => {
             document.documentElement.classList.remove('c101-route-enter')
-          }, 420)
+          }, 400)
         }
         if (prevAfter) prevAfter(to)
       }

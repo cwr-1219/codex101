@@ -14,8 +14,8 @@ export const siteConfig = {
   // 域名与开源仓库（推送到 GitHub 后替换为你仓库的真实地址）
   domain: 'codex101.example.com',
   siteUrl: 'https://codex101.example.com',
-  githubRepo: 'https://github.com/your-username/codex101',
-  githubEditBase: 'https://github.com/your-username/codex101/edit/main/docs/:path',
+  githubRepo: 'https://github.com/cwr-1219/codex101',
+  githubEditBase: 'https://github.com/cwr-1219/codex101/edit/main/docs/:path',
 
   // 创作者与交流入口
   creator: {

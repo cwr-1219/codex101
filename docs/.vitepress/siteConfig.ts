@@ -12,8 +12,8 @@ export const siteConfig = {
     'Codex101：面向零基础非程序员、职场办公与副业轻创业者的 OpenAI Codex 开源实战指南。不讲晦涩代码，只教怎么零门槛装上、怎么用大白话做出能交差、能接单、能变现的真实成品。',
 
   // 域名与开源仓库（推送到 GitHub 后替换为你仓库的真实地址）
-  domain: 'codex101.example.com',
-  siteUrl: 'https://codex101.example.com',
+  domain: 'codex101.vip',
+  siteUrl: 'https://codex101.vip',
   githubRepo: 'https://github.com/cwr-1219/codex101',
   githubEditBase: 'https://github.com/cwr-1219/codex101/edit/main/docs/:path',
 

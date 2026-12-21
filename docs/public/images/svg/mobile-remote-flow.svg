@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" fill="none">
+  <rect width="960" height="320" rx="20" fill="#F8F5EF"/>
+  <rect x="1" y="1" width="958" height="318" rx="19" stroke="#E2DACB" stroke-width="2"/>
+
+  <text x="48" y="54" fill="#1D1A17" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="800">手机远程指挥家里电脑上的 Codex：完整工作流</text>
+
+  <!-- Box 1 -->
+  <rect x="48" y="96" width="250" height="178" rx="16" fill="#FFFDF9" stroke="#E2DACB" stroke-width="1.5"/>
+  <text x="72" y="136" fill="#CF561F" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="800">你的手机端</text>
+  <text x="72" y="168" fill="#1D1A17" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">地铁/咖啡馆发需求</text>
+  <text x="72" y="202" fill="#524C45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">打开 ChatGPT 手机 App</text>
+  <text x="72" y="224" fill="#524C45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">查看进度、补充修改意见、</text>
+  <text x="72" y="246" fill="#524C45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">随时点“批准执行”</text>
+
+  <!-- Arrow 1 -->
+  <path d="M312 185H348M348 185L340 177M348 185L340 193" stroke="#CF561F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 2 -->
+  <rect x="356" y="96" width="248" height="178" rx="16" fill="#171513"/>
+  <text x="380" y="136" fill="#8DE0CB" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="800">OpenAI 加密同步</text>
+  <text x="380" y="168" fill="#F6F2EB" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">同一账号安全配对</text>
+  <text x="380" y="202" fill="#B8AFA4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">无需公网 IP、无需折腾内网穿透</text>
+  <text x="380" y="224" fill="#B8AFA4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">登录同一账号自动发现已在线设备</text>
+  <text x="380" y="246" fill="#8DE0CB" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">✓ 电脑端随时可一键断开授权</text>
+
+  <!-- Arrow 2 -->
+  <path d="M618 185H654M654 185L646 177M654 185L646 193" stroke="#1F5447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 3 -->
+  <rect x="662" y="96" width="250" height="178" rx="16" fill="#FFFDF9" stroke="#1F5447" stroke-width="1.8"/>
+  <text x="686" y="136" fill="#1F5447" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="800">家里/工位电脑</text>
+  <text x="686" y="168" fill="#1D1A17" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">本地干活并落成品</text>
+  <text x="686" y="202" fill="#524C45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">保持 Codex 桌面 App 运行</text>
+  <text x="686" y="224" fill="#524C45" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">在授权文件夹里改文件、出报告</text>
+  <text x="686" y="246" fill="#1F5447" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700">✓ 到家直接验收成品！</text>
+</svg>

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Q3 小红书矩阵增长复盘 · Codex 一句话生成 HTML PPT 示例</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+      background: #1C1917;
+      color: #1C1917;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .deck-shell {
+      width: min(1040px, 100%);
+      aspect-ratio: 16 / 9;
+      background: #FAF8F4;
+      border-radius: 20px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .slide {
+      display: none;
+      flex: 1;
+      padding: 54px 64px;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .slide.active { display: flex; }
+    .kicker {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #D95D24;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(28px, 4vw, 48px); line-height: 1.22; font-weight: 850; margin-bottom: 18px; }
+    h2 { font-size: clamp(22px, 3vw, 34px); line-height: 1.28; font-weight: 800; margin-bottom: 24px; }
+    p.lead { font-size: clamp(15px, 1.7vw, 20px); color: #57534E; line-height: 1.65; max-width: 720px; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 12px;
+    }
+    .metric-card {
+      background: #FFFFFF;
+      border: 1px solid #E5DFD3;
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .metric-val { font-size: clamp(28px, 3.6vw, 44px); font-weight: 900; color: #D95D24; margin-bottom: 6px; }
+    .metric-label { font-size: 15px; font-weight: 700; color: #1C1917; margin-bottom: 6px; }
+    .metric-sub { font-size: 13px; color: #78716C; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .panel {
+      background: #FFFFFF;
+      border: 1px solid #E5DFD3;
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .panel.accent { border-color: #1F6E5C; background: #F1FAF7; }
+    .panel h3 { font-size: 19px; margin-bottom: 12px; }
+    .panel ul { padding-left: 18px; line-height: 1.85; color: #44403C; font-size: 15px; }
+    .roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .road-step {
+      background: #FFFFFF;
+      border: 1px solid #E5DFD3;
+      border-top: 4px solid #D95D24;
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .road-step span { font-size: 12px; font-weight: 800; color: #D95D24; }
+    .road-step h3 { font-size: 18px; margin: 8px 0 10px; }
+    .road-step p { font-size: 14px; color: #57534E; line-height: 1.65; }
+    .deck-footer {
+      height: 54px;
+      border-top: 1px solid #E5DFD3;
+      background: #F3EFE6;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #57534E;
+    }
+    .controls { display: flex; align-items: center; gap: 10px; }
+    button {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid #D6CFC2;
+      background: #FFFFFF;
+      color: #1C1917;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button:hover { border-color: #D95D24; color: #D95D24; }
+    button.primary { background: #D95D24; color: #FFFFFF; border-color: #D95D24; }
+    button.primary:hover { background: #B84715; color: #FFFFFF; }
+    .hint { color: #A8A29E; font-size: 12.5px; margin-top: 14px; }
+    @media print {
+      body { background: #FFFFFF; padding: 0; }
+      .deck-shell { width: 100%; height: auto; aspect-ratio: auto; box-shadow: none; border-radius: 0; }
+      .slide { display: flex !important; min-height: 100vh; page-break-after: always; }
+      .deck-footer, .hint { display: none; }
+    }
+    @media (max-width: 720px) {
+      .deck-shell { aspect-ratio: auto; min-height: 520px; }
+      .slide { padding: 28px 22px; }
+      .metrics, .two-col, .roadmap { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="deck-shell">
+    <!-- Slide 1 -->
+    <section class="slide active">
+      <div class="kicker">2026 Q3 季度复盘 · Codex 零代码生成演示稿</div>
+      <h1>小红书矩阵增长复盘与<br />下季度 AI 内容提效方案</h1>
+      <p class="lead">从单篇手工排版到“选题库 + 模板化竖版卡片 + 开源文档站承接”，团队单月自然曝光提升 182%，收藏率翻倍。</p>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+      <div class="kicker">01 · 核心结果一览</div>
+      <h2>三个关键指标全部超额达成</h2>
+      <div class="metrics">
+        <div class="metric-card">
+          <div class="metric-val">+182%</div>
+          <div class="metric-label">自然曝光增长</div>
+          <div class="metric-sub">单篇保姆级教程最高阅读 24.6 万</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">18.4%</div>
+          <div class="metric-label">平均收藏赞比</div>
+          <div class="metric-sub">干货公式卡片显著拉升长尾搜索</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">-65%</div>
+          <div class="metric-label">单篇制图耗时</div>
+          <div class="metric-sub">从 3 小时手绘压缩至 45 分钟出图</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+      <div class="kicker">02 · 关键方法论拆解</div>
+      <h2>为什么“改用结构化卡片 + 开源文档站”有效？</h2>
+      <div class="two-col">
+        <div class="panel">
+          <h3>过去的问题</h3>
+          <ul>
+            <li>截图杂乱无统一风格，信息流里滑过即忘</li>
+            <li>步骤太长放不下，评论区问完流程就流失</li>
+            <li>热点过后内容沉底，无法沉淀品牌资产</li>
+          </ul>
+        </div>
+        <div class="panel accent">
+          <h3>Q3 跑通的新闭环</h3>
+          <ul>
+            <li>统一 3:4 暖纸白信息卡，高对比首屏抓注意力</li>
+            <li>笔记讲清框架与公式，完整模板交由文档站承接</li>
+            <li>评论区收集高频问题，直接变成下周更新目录</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+      <div class="kicker">03 · 下季度执行重点</div>
+      <h2>Q4 三个核心增长动作</h2>
+      <div class="roadmap">
+        <div class="road-step">
+          <span>动作 01</span>
+          <h3>上线免费小工具库</h3>
+          <p>围绕报价计算、选题生成、排版模板做 5 个可直接使用的小网页，提升自然转发。</p>
+        </div>
+        <div class="road-step">
+          <span>动作 02</span>
+          <h3>建立读者案例共创</h3>
+          <p>每周精选 2 个普通人用 Codex 做出的真实副业成品，做成前后对比复盘系列。</p>
+        </div>
+        <div class="road-step">
+          <span>动作 03</span>
+          <h3>标准化 SOP 沉淀</h3>
+          <p>将每套已验证的 Prompt 与验收清单同步开源，持续放大搜索与口碑复利。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="deck-footer">
+      <div><strong>Codex101</strong> · 真实案例演示成品（<span id="pageNum">1 / 4</span>）</div>
+      <div class="controls">
+        <button id="prevBtn" type="button">← 上一页</button>
+        <button id="nextBtn" type="button">下一页 →</button>
+        <button class="primary" type="button" onclick="window.print()">导出 PDF</button>
+      </div>
+    </footer>
+  </div>
+  <p class="hint">提示：按键盘 ← / → 方向键即可翻页；点击右下角「导出 PDF」可直接打印交付给老板。</p>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let idx = 0;
+    const pageNum = document.getElementById('pageNum');
+    function render() {
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      pageNum.textContent = `${idx + 1} / ${slides.length}`;
+    }
+    document.getElementById('prevBtn').onclick = () => { idx = Math.max(0, idx - 1); render(); };
+    document.getElementById('nextBtn').onclick = () => { idx = Math.min(slides.length - 1, idx + 1); render(); };
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') { idx = Math.min(slides.length - 1, idx + 1); render(); }
+      if (e.key === 'ArrowLeft') { idx = Math.max(0, idx - 1); render(); }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <rect width="960" height="360" rx="20" fill="#FAF8F4"/>
+  <rect x="1" y="1" width="958" height="358" rx="19" stroke="#E5DFD3" stroke-width="2"/>
+
+  <text x="48" y="52" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="800" letter-spacing="1">零门槛上手路线</text>
+  <text x="48" y="84" fill="#1C1917" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="800">纯小白装上 Codex 的最短 3 步（跳过所有命令行）</text>
+
+  <!-- Step 1 -->
+  <rect x="48" y="116" width="268" height="200" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <rect x="70" y="138" width="66" height="26" rx="13" fill="#FDEEE7"/>
+  <text x="84" y="156" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800">STEP 01</text>
+  <text x="70" y="196" fill="#1C1917" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">下载桌面 App</text>
+  <text x="70" y="226" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">去 OpenAI 官网下载</text>
+  <text x="70" y="248" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">Windows 或 macOS 客户端</text>
+  <text x="70" y="286" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">✓ 像微信一样双击安装</text>
+
+  <!-- Arrow 1 -->
+  <path d="M326 216H348M348 216L341 209M348 216L341 223" stroke="#D95D24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="356" y="116" width="268" height="200" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <rect x="378" y="138" width="66" height="26" rx="13" fill="#FDEEE7"/>
+  <text x="392" y="156" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800">STEP 02</text>
+  <text x="378" y="196" fill="#1C1917" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">登录并选工作目录</text>
+  <text x="378" y="226" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">登录 ChatGPT 账号后，</text>
+  <text x="378" y="248" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">在电脑建一个英文空文件夹</text>
+  <text x="378" y="286" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">✓ 路径别带中文最稳妥</text>
+
+  <!-- Arrow 2 -->
+  <path d="M634 216H656M656 216L649 209M656 216L649 223" stroke="#D95D24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="664" y="116" width="248" height="200" rx="16" fill="#FFFFFF" stroke="#1F6E5C" stroke-width="2"/>
+  <rect x="686" y="138" width="66" height="26" rx="13" fill="#E8F5F1"/>
+  <text x="700" y="156" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12.5" font-weight="800">STEP 03</text>
+  <text x="686" y="196" fill="#1C1917" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="800">发指令验收成品</text>
+  <text x="686" y="226" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">粘贴本教程准备好的指令，</text>
+  <text x="686" y="248" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5">等 1 分钟双击打开成品！</text>
+  <text x="686" y="286" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700">✓ 不满意直接说大白话改</text>
+</svg>

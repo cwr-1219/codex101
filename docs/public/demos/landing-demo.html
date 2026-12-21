@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林屿视觉工作室 · Codex 零代码副业落地页示例</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+      background: #FAF8F4;
+      color: #1C1917;
+      line-height: 1.7;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 20px 0;
+      border-bottom: 1px solid #E5DFD3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand { font-weight: 850; font-size: 18px; }
+    .brand span { color: #D95D24; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border-radius: 10px;
+      background: #D95D24;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 14.5px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: #B84715; }
+    .btn-outline {
+      background: #FFFFFF;
+      color: #1C1917;
+      border: 1px solid #D6CFC2;
+    }
+    .hero { padding: 56px 0 48px; text-align: center; }
+    .badge {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1F6E5C;
+      background: #E8F5F1;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.22; font-weight: 850; margin-bottom: 16px; }
+    .hero p { max-width: 600px; margin: 0 auto 26px; color: #57534E; font-size: 16.5px; }
+    .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    section { padding: 44px 0; }
+    h2 { font-size: 26px; font-weight: 800; margin-bottom: 22px; text-align: center; }
+    .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E5DFD3;
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+    }
+    .card.featured { border: 2px solid #D95D24; box-shadow: 0 14px 30px rgba(217, 93, 36, 0.1); }
+    .card .tag { font-size: 12px; font-weight: 800; color: #D95D24; margin-bottom: 8px; }
+    .card h3 { font-size: 20px; margin-bottom: 8px; }
+    .price { font-size: 32px; font-weight: 900; margin: 10px 0 16px; }
+    .price small { font-size: 14px; font-weight: 500; color: #78716C; }
+    .card ul { padding-left: 18px; color: #57534E; font-size: 14px; margin-bottom: 22px; flex: 1; }
+    .card li { margin-bottom: 8px; }
+    .modal-mask {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 25, 23, 0.55);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-mask.open { display: flex; }
+    .modal {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 28px;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+    .modal h3 { margin-bottom: 10px; }
+    .modal p { font-size: 14.5px; color: #57534E; margin-bottom: 18px; }
+    .wechat-box {
+      padding: 16px;
+      border-radius: 12px;
+      background: #FAF8F4;
+      border: 1px dashed #D95D24;
+      font-weight: 800;
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      border-top: 1px solid #E5DFD3;
+      color: #78716C;
+      font-size: 13px;
+    }
+    @media (max-width: 760px) {
+      .pricing { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">林屿<span>视觉</span> · Demo</div>
+      <button class="btn" onclick="openModal('免费咨询档期')">立即预约档期</button>
+    </header>
+
+    <div class="hero">
+      <span class="badge">Codex 一句话生成 · 副业接单落地页示例</span>
+      <h1>为独立品牌与自媒体博主<br />拍出自带成交感的产品视觉</h1>
+      <p>不用自己懂代码，也不必花几千元外包建站。像这样手机和电脑都清晰的个人服务主页，用 Codex 12 分钟就能做好并免费上线。</p>
+      <div class="hero-btns">
+        <button class="btn" onclick="openModal('预约免费 15 分钟沟通')">获取报价与档期</button>
+        <a class="btn btn-outline" href="#pricing">查看 3 档透明套餐</a>
+      </div>
+    </div>
+
+    <section id="pricing">
+      <h2>透明服务套餐（示例）</h2>
+      <div class="pricing">
+        <div class="card">
+          <div class="tag">适合冷启动测试</div>
+          <h3>轻享单品组</h3>
+          <div class="price">¥899 <small>/ 套</small></div>
+          <ul>
+            <li>12 张精修小红书 3:4 竖版产品图</li>
+            <li>含 2 套场景光影与道具搭配</li>
+            <li>3 个工作日交付原图与压缩版</li>
+          </ul>
+          <button class="btn btn-outline" onclick="openModal('咨询：轻享单品组 ¥899')">咨询该套餐</button>
+        </div>
+
+        <div class="card featured">
+          <div class="tag">最多客户选择</div>
+          <h3>爆款种草全案</h3>
+          <div class="price">¥1,899 <small>/ 套</small></div>
+          <ul>
+            <li>28 张精修产品与真人手持场景图</li>
+            <li>附送 3 条 15 秒竖屏产品特写短视频</li>
+            <li>免费修改 2 轮，含小红书封面排版建议</li>
+          </ul>
+          <button class="btn" onclick="openModal('咨询：爆款种草全案 ¥1,899')">预约热门套餐</button>
+        </div>
+
+        <div class="card">
+          <div class="tag">品牌月度合作</div>
+          <h3>长期内容视觉顾问</h3>
+          <div class="price">¥3,999 <small>/ 月</small></div>
+          <ul>
+            <li>每月稳定产出 60 张上新与活动视觉</li>
+            <li>专属视觉风格规范，统一品牌调性</li>
+            <li>优先排期，48 小时极速响应加急需求</li>
+          </ul>
+          <button class="btn btn-outline" onclick="openModal('咨询：月度视觉顾问')">了解长期合作</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      本页面为「Codex101」教学示例成品 · 100% 纯静态单文件，可直接托管免费上线
+    </footer>
+  </div>
+
+  <div class="modal-mask" id="modalMask" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <h3 id="modalTitle">添加微信预约沟通</h3>
+      <p>复制下方微信号并备注「视觉咨询」，我将在 2 小时内回复你的档期与案例集。</p>
+      <div class="wechat-box">WeChat: LinYuStudio_Demo</div>
+      <button class="btn" style="width: 100%" onclick="closeModal()">我知道了</button>
+    </div>
+  </div>
+
+  <script>
+    function openModal(title) {
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalMask').classList.add('open');
+    }
+    function closeModal() {
+      document.getElementById('modalMask').classList.remove('open');
+    }
+  </script>
+</body>
+</html>

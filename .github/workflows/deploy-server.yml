@@ -1,0 +1,44 @@
+name: Build and Deploy to Self-Hosted Server
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    # 只有配置了 SERVER_HOST 密钥时才执行服务器同步，避免 Fork 用户首次运行报错
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build static docs
+        run: pnpm build
+
+      - name: Deploy static files to server via rsync
+        if: ${{ secrets.SERVER_HOST != '' }}
+        uses: burnett01/rsync-deployments@7.0.1
+        with:
+          switches: -avzr --delete
+          path: docs/.vitepress/dist/
+          remote_path: ${{ secrets.SERVER_TARGET_DIR }}
+          remote_host: ${{ secrets.SERVER_HOST }}
+          remote_user: ${{ secrets.SERVER_USER }}
+          remote_key: ${{ secrets.SERVER_SSH_KEY }}

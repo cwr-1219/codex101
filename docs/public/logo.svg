@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="c101Bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#221E1A"/>
+      <stop offset="1" stop-color="#141210"/>
+    </linearGradient>
+    <linearGradient id="c101Accent" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7A86A"/>
+      <stop offset="0.55" stop-color="#F2834B"/>
+      <stop offset="1" stop-color="#CF561F"/>
+    </linearGradient>
+  </defs>
+  <!-- 建筑感不对称圆角方章 -->
+  <rect x="3" y="3" width="58" height="58" rx="15" fill="url(#c101Bg)" stroke="#F2834B" stroke-opacity="0.32" stroke-width="2"/>
+  <!-- 顶部精致琥珀流光线 -->
+  <path d="M16 11H48" stroke="url(#c101Accent)" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+  <!-- 左侧核心符：极简 > 命令箭头 -->
+  <path d="M15 24L25 32L15 40" stroke="url(#c101Accent)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 右侧几何 101 标识（竖杠 + 胶囊零 + 竖杠） -->
+  <path d="M32 24V40" stroke="#F6F2EB" stroke-width="3.6" stroke-linecap="round"/>
+  <rect x="37.5" y="25" width="8.5" height="14" rx="4.25" stroke="#8DE0CB" stroke-width="3.2"/>
+  <path d="M51 24V40" stroke="#F6F2EB" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- 底部稳态微标 -->
+  <rect x="15" y="48" width="14" height="3.2" rx="1.6" fill="#F2834B"/>
+  <rect x="33" y="48" width="16" height="3.2" rx="1.6" fill="#8DE0CB" opacity="0.72"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "codex101",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Codex101：面向零基础非程序员、职场办公与副业轻创业者的 OpenAI Codex 开源实战指南",
+  "scripts": {
+    "dev": "vitepress dev docs --host",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host",
+    "cards": "node xiaohongshu/render-cards.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" fill="none">
+  <rect width="960" height="340" rx="20" fill="#FAF8F4"/>
+  <rect x="1" y="1" width="958" height="338" rx="19" stroke="#E5DFD3" stroke-width="2"/>
+
+  <text x="48" y="52" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="800" letter-spacing="1">小白安全与省钱底线</text>
+  <text x="48" y="84" fill="#1C1917" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="800">记住这 3 条铁律，永远不怕 AI 删错文件或烧光额度</text>
+
+  <rect x="48" y="114" width="276" height="186" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <text x="70" y="152" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800">铁律 1 · 永远建新空文件夹</text>
+  <text x="70" y="186" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">绝不要把“整个桌面”或“我的</text>
+  <text x="70" y="210" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">文档”直接交给 Codex。</text>
+  <text x="70" y="246" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700">✓ 每个项目一个英文/拼音空目录</text>
+
+  <rect x="342" y="114" width="276" height="186" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <text x="364" y="152" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800">铁律 2 · 换任务就开新对话</text>
+  <text x="364" y="186" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">同一个对话聊太长，不仅变笨</text>
+  <text x="364" y="210" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">还会成倍消耗你的使用额度。</text>
+  <text x="364" y="246" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700">✓ 一件事聊完就点击 New Chat</text>
+
+  <rect x="636" y="114" width="276" height="186" rx="16" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+  <text x="658" y="152" fill="#D95D24" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="800">铁律 3 · 看清弹窗再点同意</text>
+  <text x="658" y="186" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">遇到删除文件、执行未知命令</text>
+  <text x="658" y="210" fill="#57534E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14">或需要账号密码时，务必先停下。</text>
+  <text x="658" y="246" fill="#1F6E5C" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13.5" font-weight="700">✓ 重要原文件操作前先复制备份</text>
+</svg>

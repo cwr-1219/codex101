@@ -2,6 +2,9 @@ import DefaultTheme from 'vitepress/theme'
 import { h } from 'vue'
 import type { Theme } from 'vitepress'
 import HomeLanding from './components/HomeLanding.vue'
+import ListingCheckerTool from './components/ListingCheckerTool.vue'
+import HighlightedTextPreview from './components/HighlightedTextPreview.vue'
+import KeywordCoveragePanel from './components/KeywordCoveragePanel.vue'
 import FollowBanner from './components/FollowBanner.vue'
 import ReadingProgress from './components/ReadingProgress.vue'
 import ImageLightbox from './components/ImageLightbox.vue'
@@ -19,6 +22,9 @@ export default {
   },
   enhanceApp({ app, router }) {
     app.component('HomeLanding', HomeLanding)
+    app.component('ListingCheckerTool', ListingCheckerTool)
+    app.component('HighlightedTextPreview', HighlightedTextPreview)
+    app.component('KeywordCoveragePanel', KeywordCoveragePanel)
 
     // 丝滑页面切换过渡 + 慢网/丢包超时兜底自救（避免地址栏变了但正文卡在上一页）
     if (typeof window !== 'undefined') {

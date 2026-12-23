@@ -40,6 +40,17 @@ export default defineConfig({
       { text: '实战案例', link: '/cases/01-ppt-slides' },
       { text: '提示词速查', link: '/resources/01-prompt-cheatsheet' },
       { text: '关于与共建', link: '/resources/02-about-and-credits' },
+      {
+        text: '跨境工具库',
+        items: [
+          { text: '系列总览与路线图', link: '/cross-border/' },
+          { text: 'Listing 违禁词与埋词体检台', link: '/cross-border/listing-checker' },
+          { text: '竞品差评挖掘 Skill 演示', link: '/cross-border/review-miner-showcase' },
+          { text: '方案 1 规划：利润核算台', link: '/cross-border/plans/01-profit-and-selection' },
+          { text: '方案 3 规划：PI 报价与开发信', link: '/cross-border/plans/03-pi-and-outreach' },
+          { text: '方案 4 规划：商品图合规工坊', link: '/cross-border/plans/04-image-compliance-studio' },
+        ],
+      },
     ],
 
     sidebar: [
@@ -91,6 +102,18 @@ export default defineConfig({
         items: [
           { text: '25 · 小白高频 Prompt 速查卡', link: '/resources/01-prompt-cheatsheet' },
           { text: '26 · 关于本项目、MIT 致谢与更新路线', link: '/resources/02-about-and-credits' },
+        ],
+      },
+      {
+        text: '五、跨境电商 AI 工具库（系列专题）',
+        collapsed: false,
+        items: [
+          { text: '00 · 跨境 AI 工具库总览（2→1→3→4）', link: '/cross-border/' },
+          { text: '01 · 在线工具：Listing 违禁词 + 埋词体检台', link: '/cross-border/listing-checker' },
+          { text: '02 · Skill 实战：竞品 1~3 星差评挖掘', link: '/cross-border/review-miner-showcase' },
+          { text: '规划 · 方案 1：利润与选品生死核算台', link: '/cross-border/plans/01-profit-and-selection' },
+          { text: '规划 · 方案 3：英文 PI 生成与背调开发信', link: '/cross-border/plans/03-pi-and-outreach' },
+          { text: '规划 · 方案 4：商品图合规与批量出图', link: '/cross-border/plans/04-image-compliance-studio' },
         ],
       },
     ],

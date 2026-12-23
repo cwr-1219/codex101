@@ -11,6 +11,8 @@ pageClass: c101-tool-page
 
 <SkillInstallCard skill-id="cross-border-listing-checker" />
 
+<SkillVsRawCompare />
+
 ---
 
 ## 方式二：免安装 · 30 秒网页在线试玩（3 步看懂怎么点）

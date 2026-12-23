@@ -5,6 +5,7 @@ import HomeLanding from './components/HomeLanding.vue'
 import ListingCheckerTool from './components/ListingCheckerTool.vue'
 import HighlightedTextPreview from './components/HighlightedTextPreview.vue'
 import KeywordCoveragePanel from './components/KeywordCoveragePanel.vue'
+import SkillInstallCard from './components/SkillInstallCard.vue'
 import FollowBanner from './components/FollowBanner.vue'
 import ReadingProgress from './components/ReadingProgress.vue'
 import ImageLightbox from './components/ImageLightbox.vue'
@@ -25,6 +26,7 @@ export default {
     app.component('ListingCheckerTool', ListingCheckerTool)
     app.component('HighlightedTextPreview', HighlightedTextPreview)
     app.component('KeywordCoveragePanel', KeywordCoveragePanel)
+    app.component('SkillInstallCard', SkillInstallCard)
 
     // 丝滑页面切换过渡 + 慢网/丢包超时兜底自救（避免地址栏变了但正文卡在上一页）
     if (typeof window !== 'undefined') {

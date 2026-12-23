@@ -5,11 +5,13 @@ description: 面向非程序员跨境运营的开源 Agent Skill 实战指南：
 
 # 竞品 1~3 星差评挖掘 Skill 实战与报告演示
 
-「**竞品差评挖掘 Skill（`cross-border-review-miner`）**」是 Codex101 跨境工具库方案 2 的第二个核心交付物。即使你完全不懂编程，只要把从插件或平台导出的竞品 **1~3 星差评 CSV 表格**交给 Codex / AGY，它就会先调用本地确定性脚本精确统计样本与星级分布，再为你输出结构化的 **Top 5 差评痛点、中英双语买家原声、反向五点卖点对比** 与 **产品改款止损清单**。
+「**竞品差评挖掘 Skill（`cross-border-review-miner`）**」是与 `cross-border-listing-checker` 相互独立的纯业务执行技能。装进 **WorkBuddy / Codex / AGY** 后，只要把从插件或平台导出的竞品 **1~3 星差评 CSV 表格**拖进对话框，它就会先调用本地确定性脚本精确统计样本与星级分布，再为你直接输出结构化的 **Top 5 差评痛点、中英双语买家原声、反向五点卖点对比** 与 **产品改款止损清单**。
+
+<SkillInstallCard skill-id="cross-border-review-miner" />
 
 ---
 
-## 一、零代码快速上手：安装与调用步骤
+## 一、示例数据集与手动运行说明
 
 ### 1. 仓库定位与下载体验数据
 
